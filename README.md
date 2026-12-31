@@ -2,7 +2,7 @@
 
 长对话结束前，用 **项目交接** 把已完成的工作、验证证据和断点写入工程根目录的 `PROJECT_STATE.md`。在同一工程的新会话中，用 **项目接续** 检查文件和日志有什么变化，再从实际断点继续工作。
 
-[下载 ZIP](https://github.com/mio-4396/codex-project-handoff/archive/refs/heads/main.zip) · [查看交接规则](skills/handoff/SKILL.md) · [查看接续规则](skills/resume-project/SKILL.md)
+**[下载 v1.0 离线安装包（ZIP）](https://github.com/mio-4396/codex-project-handoff/releases/download/v1.0/codex-project-handoff-v1.0.zip)** · [版本说明与校验文件](https://github.com/mio-4396/codex-project-handoff/releases/tag/v1.0) · [交接规则](skills/handoff/SKILL.md) · [接续规则](skills/resume-project/SKILL.md)
 
 | 使用时机 | 桌面端 `/` 菜单 | 直接调用 Skill | 执行范围 |
 | --- | --- | --- | --- |
@@ -13,7 +13,11 @@
 
 ### Windows
 
-下载并解压 ZIP，进入包含 [install.ps1](install.ps1) 的文件夹，在 PowerShell 中运行以下命令。第一行预览文件路径，第二行执行安装。
+1. 下载上方安装包，**先完整解压**，再双击 [install.cmd](install.cmd)。它会调用同目录的 [install.ps1](install.ps1)，无需 Git 或管理员权限。
+2. 安装完成后，保存当前工作，退出并重新打开 Codex。
+3. 在空白输入框输入 `/prompts` 查找两个命令，或输入 `$handoff` 和 `$resume-project` 分别调用。
+
+如果希望先预览安装位置，可以改用 PowerShell。在解压后的文件夹中运行第一行预览，再运行第二行安装。
 
 ```powershell
 .\install.ps1 -WhatIf
@@ -24,7 +28,7 @@
 
 ### 手动安装
 
-如果系统限制脚本执行，或你使用其他平台，可按下表复制到 Codex 用户目录。保留子目录结构，避免覆盖已有的同名文件。
+如果系统限制脚本执行，或你使用其他平台，可按下表复制到 Codex 用户目录。保留子目录结构，避免覆盖已有的同名文件。手动安装不需要修改系统的脚本执行策略。
 
 | 仓库内的文件或目录 | 在 Codex 用户目录中的位置 |
 | --- | --- |
