@@ -1,0 +1,7 @@
+# Keep local handoff notes and development settings out of the distribution.
+PROJECT_STATE.md
+.env
+.env.*
+.codex/
+.DS_Store
+Thumbs.db

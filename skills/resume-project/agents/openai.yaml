@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目接续"
+  short_description: "读取 PROJECT_STATE.md，核对工程现状，从上次断点继续并验证结果"
+  default_prompt: "使用 $resume-project 自动查找并读取 PROJECT_STATE.md，核对当前工程和已有证据，遵守原有约束，从核实后的断点继续完成任务并验证结果。"

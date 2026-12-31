@@ -1,0 +1,5 @@
+# Keep the six installed files byte-identical across ZIP downloads and Git clones.
+skills/** -text
+prompts/** -text
+README.md text eol=lf
+install.ps1 text eol=crlf
