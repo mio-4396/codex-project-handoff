@@ -25,7 +25,10 @@ $pending = foreach ($name in $files) {
     if (-not [IO.File]::Exists($source)) { throw "缺少安装源文件 $source" }
 
     if ([IO.File]::Exists($target)) {
-        if ((Get-FileHash -LiteralPath $source).Hash -ne (Get-FileHash -LiteralPath $target).Hash) {
+        $expected = [IO.File]::ReadAllBytes($source)
+        if ([IO.FileInfo]::new($target).Length -ne $expected.Length -or
+            -not [Collections.StructuralComparisons]::StructuralEqualityComparer.Equals(
+                $expected, [IO.File]::ReadAllBytes($target))) {
             throw "文件内容冲突，已停止安装并保留原文件 $target"
         }
         Write-Host "内容相同，跳过 $target"
