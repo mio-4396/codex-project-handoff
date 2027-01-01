@@ -1,4 +1,4 @@
 interface:
   display_name: "项目交接"
-  short_description: "核对当前对话和工程证据，更新 PROJECT_STATE.md 并给出接续提示词"
-  default_prompt: "使用 $handoff 核对当前对话和实际工程，生成或更新项目根目录的 PROJECT_STATE.md，最后提供可直接复制的新会话接续提示词。只写交接文档，不改工程、不重跑耗时任务。"
+  short_description: "快速保存原任务、真实进度和断点，方便新会话继续完成工作"
+  default_prompt: "请用 $handoff 暂停当前工作，利用已有信息快速写好 PROJECT_STATE.md，让我在新会话里从断点接着完成原任务。"
